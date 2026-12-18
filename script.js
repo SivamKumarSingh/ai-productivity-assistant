@@ -232,3 +232,4 @@ function toggleTheme() {
     button.textContent = "🌙 Dark Mode";
   }
 }
+console.log("SmartFlow AI JavaScript Loaded");
