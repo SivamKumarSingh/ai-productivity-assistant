@@ -546,3 +546,16 @@ body.dark-mode #chatInput::placeholder {
   color: black !important;
   opacity: 1 !important;
 }
+/* Light Mode */
+#chatInput {
+  background: white !important;
+  color: black !important;
+  -webkit-text-fill-color: black !important;
+}
+
+/* Dark Mode */
+body.dark-mode #chatInput {
+  background: #1f2937 !important;
+  color: white !important;
+  -webkit-text-fill-color: white !important;
+}
