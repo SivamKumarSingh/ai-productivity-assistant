@@ -434,3 +434,26 @@ body.dark-mode p {
     width: auto;
   }
 }
+/* Dark Mode Text Visibility Fix */
+
+body.dark-mode .sidebar h2,
+body.dark-mode .sidebar p,
+body.dark-mode .sidebar button {
+  color: #ffffff !important;
+}
+
+body.dark-mode .main h1,
+body.dark-mode .main h2,
+body.dark-mode .main h3,
+body.dark-mode .main p {
+  color: #f9fafb;
+}
+
+body.dark-mode .quick-actions h2 {
+  color: #7da5ff;
+}
+
+body.dark-mode .welcome-card h2,
+body.dark-mode .welcome-card p {
+  color: #ffffff;
+}
