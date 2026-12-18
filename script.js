@@ -271,3 +271,6 @@ function updateDateTime() {
 
 updateDateTime();
 setInterval(updateDateTime, 1000);
+window.addEventListener("load", function () {
+  updateDateTime();
+});
