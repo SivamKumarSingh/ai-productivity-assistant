@@ -534,55 +534,15 @@ body.dark-mode #chatInput::placeholder {
   color: #6b7280;
   opacity: 1;
 }
-/* AI Assistant Dark Input */
-body.dark-mode #chatInput {
-  background: #111827 !important;
-  color: #ffffff !important;
-  border: 1px solid #526df5 !important;
-}
+/* AI Assistant Input Final */
 
-body.dark-mode #chatInput::placeholder {
-  color: #d1d5db !important;
-}
-body.dark-mode .chat-input input#chatInput {
-  background-color: #000000 !important;
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff !important;
-  border: 2px solid #526df5 !important;
-}
-body.dark-mode #chatInput {
-  background-color: #000 !important;
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  appearance: none !important;
-}
-body.dark-mode #chat .chat-input #chatInput {
-  background: #111827 !important;
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff !important;
-  caret-color: #ffffff !important;
-  border: 2px solid #526df5 !important;
-  opacity: 1 !important;
-}
-
-body.dark-mode #chat .chat-input #chatInput::placeholder {
-  color: #d1d5db !important;
-  -webkit-text-fill-color: #d1d5db !important;
-}
-body.dark-mode #chatInput {
-  color: #000000 !important;
-  -webkit-text-fill-color: #000000 !important;
-}
-body.dark-mode #chatInput {
-  background: white !important;
+#chatInput {
+  background-color: white !important;
   color: black !important;
   -webkit-text-fill-color: black !important;
 }
 
-body.dark-mode #chatInput::placeholder {
+#chatInput::placeholder {
   color: black !important;
-}
-body.dark-mode #chatInput {
-  color: #000000 !important;
-  -webkit-text-fill-color: #000000 !important;
+  opacity: 1 !important;
 }
