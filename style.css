@@ -545,3 +545,15 @@ body.dark-mode .chat-input input::placeholder {
 body.dark-mode .chat-input button {
   color: #ffffff !important;
 }
+/* AI Chat Typing Text Dark Mode Fix */
+body.dark-mode #chat input,
+body.dark-mode #chat textarea {
+  color: #ffffff !important;
+  background: #374151 !important;
+  caret-color: #ffffff !important;
+}
+
+body.dark-mode #chat input::placeholder,
+body.dark-mode #chat textarea::placeholder {
+  color: #d1d5db !important;
+}
