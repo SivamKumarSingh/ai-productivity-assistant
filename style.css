@@ -472,3 +472,23 @@ body.dark-mode header h1 {
 body.dark-mode header p {
   color: #d1d5db !important;
 }
+/* Sidebar Menu Visibility Fix */
+body.dark-mode .sidebar-menu button {
+  color: #ffffff !important;
+  background-color: transparent;
+  opacity: 1;
+  visibility: visible;
+}
+
+body.dark-mode .sidebar-menu button:hover {
+  background-color: #526df5;
+  color: #ffffff !important;
+}
+
+body.dark-mode .sidebar h2 {
+  color: #7da5ff !important;
+}
+
+body.dark-mode .sidebar .tagline {
+  color: #d1d5db !important;
+}
