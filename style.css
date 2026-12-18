@@ -525,3 +525,9 @@ body.dark-mode .main header .profile {
 body.dark-mode .main header p {
   color: #d1d5db !important;
 }
+/* AI Assistant Dark Mode Fix */
+body.dark-mode #chat h2 {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
