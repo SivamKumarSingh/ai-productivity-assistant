@@ -250,3 +250,24 @@ if (themeButton) {
 }
 
 console.log("SmartFlow AI JavaScript Loaded");
+// Live Date and Time
+function updateDateTime() {
+  const dateElement = document.getElementById("liveDateTime");
+
+  if (dateElement) {
+    const now = new Date();
+
+    dateElement.textContent = now.toLocaleString("en-IN", {
+      weekday: "long",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit"
+    });
+  }
+}
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
