@@ -531,3 +531,17 @@ body.dark-mode #chat h2 {
   opacity: 1 !important;
   visibility: visible !important;
 }
+/* AI Assistant Input Dark Mode Fix */
+body.dark-mode .chat-input input {
+  background: #374151 !important;
+  color: #ffffff !important;
+  border: 1px solid #6b7280 !important;
+}
+
+body.dark-mode .chat-input input::placeholder {
+  color: #d1d5db !important;
+}
+
+body.dark-mode .chat-input button {
+  color: #ffffff !important;
+}
