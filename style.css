@@ -552,3 +552,16 @@ body.dark-mode #chatInput {
   -webkit-text-fill-color: #fff !important;
   appearance: none !important;
 }
+body.dark-mode #chat .chat-input #chatInput {
+  background: #111827 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  border: 2px solid #526df5 !important;
+  opacity: 1 !important;
+}
+
+body.dark-mode #chat .chat-input #chatInput::placeholder {
+  color: #d1d5db !important;
+  -webkit-text-fill-color: #d1d5db !important;
+}
