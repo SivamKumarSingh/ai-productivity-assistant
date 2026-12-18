@@ -525,3 +525,15 @@ body.dark-mode .main header .profile {
 body.dark-mode .main header p {
   color: #d1d5db !important;
 }
+/* AI Assistant Input Fix */
+body.dark-mode #chatInput {
+  background: #ffffff;
+  color: #111827;
+  border: 2px solid #526df5;
+  opacity: 1;
+}
+
+body.dark-mode #chatInput::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
