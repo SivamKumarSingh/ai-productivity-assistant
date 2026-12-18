@@ -1,0 +1,240 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5fb;
+  color: #222;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #171d35;
+  color: white;
+  padding: 25px 15px;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 8px;
+  color: #7da5ff;
+}
+
+.tagline {
+  color: #aaa;
+  margin-bottom: 30px;
+  font-size: 13px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 10px 0;
+  background: transparent;
+  color: white;
+}
+
+button {
+  border: none;
+  padding: 12px 17px;
+  border-radius: 8px;
+  background: #526df5;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+header p {
+  color: #777;
+  margin-top: 8px;
+}
+
+.profile {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.page h2 {
+  margin-bottom: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.card h3 {
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  color: #526df5;
+}
+
+.entry, .chat-input {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+textarea {
+  min-height: 130px;
+  margin: 12px 0;
+  resize: vertical;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: white;
+  padding: 15px;
+  border-radius: 9px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+li button {
+  padding: 8px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.chat-box {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  min-height: 300px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+  max-width: 85%;
+  line-height: 1.5;
+}
+
+.bot {
+  background: #e9edff;
+}
+
+.user {
+  background: #d9f8e7;
+  margin-left: auto;
+}
+
+.hint {
+  color: #888;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.timer {
+  font-size: 65px;
+  font-weight: bold;
+  color: #526df5;
+  margin: 35px 0;
+}
+
+#notesList .card {
+  margin-top: 15px;
+}
+
+@media(max-width: 700px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .sidebar h2, .tagline {
+    width: 100%;
+  }
+
+  .sidebar button {
+    width: auto;
+    font-size: 12px;
+    padding: 9px;
+  }
+
+  .main {
+    padding: 18px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
