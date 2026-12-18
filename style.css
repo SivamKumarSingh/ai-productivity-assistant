@@ -161,7 +161,8 @@ li button {
 }
 
 .chat-box {
-  background: Black;
+  background: White
+;
   padding: 18px;
   border-radius: 12px;
   min-height: 300px;
