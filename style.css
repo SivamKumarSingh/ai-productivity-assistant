@@ -546,3 +546,9 @@ body.dark-mode .chat-input input#chatInput {
   -webkit-text-fill-color: #ffffff !important;
   border: 2px solid #526df5 !important;
 }
+body.dark-mode #chatInput {
+  background-color: #000 !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  appearance: none !important;
+}
