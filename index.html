@@ -100,8 +100,7 @@ index.html
       <div id="chatMessages" class="chat-box">
         <div class="message bot">Hello! How can I help you today?</div>
       </div>
-      <div class="chat-input">
-        <input id="chatInput" type="text" placeholder="Ask me anything..." style="color: #000000 !important; -webkit-text-fill-color: #000000 !important; background-color: #ffffff !important; opacity: 1;">
+      <input id="chatInput" type="text" placeholder="Ask me anything..." oninput="this.style.setProperty('color', 'black', 'important'); this.style.setProperty('-webkit-text-fill-color', 'black', 'important');">
         <button onclick="sendMessage()">Send</button>
       </div>
       <p class="hint">Demo assistant. Connect an AI API for real AI responses.</p>
