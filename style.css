@@ -384,3 +384,53 @@ body.dark-mode p {
     width: 100%;
   }
 }
+/* Professional Sidebar */
+.sidebar {
+  background: linear-gradient(180deg, #171d35, #252f52);
+  padding: 28px 18px;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.sidebar-menu button {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 10px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.sidebar-menu button:hover {
+  background: #526df5;
+  transform: translateX(5px);
+}
+
+.sidebar-menu #themeToggle {
+  background: #37446b;
+  margin-bottom: 12px;
+}
+
+.sidebar-menu #themeToggle:hover {
+  background: #526df5;
+}
+
+@media (max-width: 700px) {
+  .sidebar-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sidebar-menu button {
+    width: auto;
+  }
+}
