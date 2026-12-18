@@ -221,15 +221,32 @@ renderTasks();
 renderPlans();
 renderNotes();
 updateTimer();
+
 function toggleTheme() {
   document.body.classList.toggle("dark-mode");
 
-  const button = document.getElementById("themeToggle");
+  const isDark = document.body.classList.contains("dark-mode");
 
-  if (document.body.classList.contains("dark-mode")) {
-    button.textContent = "☀️ Light Mode";
-  } else {
-    button.textContent = "🌙 Dark Mode";
-  }
+  localStorage.setItem("theme", isDark ? "dark" : "light");
+
+  const button = document.getElementById("themeToggle");
+  button.textContent = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
 }
+
+// Remember selected theme after refresh
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+  document.body.classList.add("dark-mode");
+}
+
+const themeButton = document.getElementById("themeToggle");
+
+if (themeButton) {
+  themeButton.textContent =
+    document.body.classList.contains("dark-mode")
+      ? "☀️ Light Mode"
+      : "🌙 Dark Mode";
+}
+
 console.log("SmartFlow AI JavaScript Loaded");
