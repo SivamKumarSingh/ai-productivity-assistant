@@ -537,3 +537,13 @@ body.dark-mode #chatInput::placeholder {
   color: #6b7280;
   opacity: 1;
 }
+/* AI Assistant Dark Input */
+body.dark-mode #chatInput {
+  background: #111827 !important;
+  color: #ffffff !important;
+  border: 1px solid #526df5 !important;
+}
+
+body.dark-mode #chatInput::placeholder {
+  color: #d1d5db !important;
+}
