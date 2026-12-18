@@ -492,3 +492,36 @@ body.dark-mode .sidebar h2 {
 body.dark-mode .sidebar .tagline {
   color: #d1d5db !important;
 }
+/* FINAL DARK MODE VISIBILITY FIX */
+
+body.dark-mode .sidebar {
+  background: #171d35 !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode .sidebar-menu button {
+  color: #ffffff !important;
+  background: transparent !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+body.dark-mode .sidebar-menu button:hover {
+  background: #526df5 !important;
+}
+
+body.dark-mode .main header h1 {
+  color: #ffffff !important;
+  visibility: visible !important;
+}
+
+body.dark-mode .main header .profile {
+  background: #374151 !important;
+  color: #ffffff !important;
+  visibility: visible !important;
+}
+
+body.dark-mode .main header p {
+  color: #d1d5db !important;
+}
