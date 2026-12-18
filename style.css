@@ -245,7 +245,10 @@ body.dark-mode {
   background: #111827;
   color: #f9fafb;
 }
-
+body.dark-mode #chatInput {
+  background: black !important;
+  color: white !important;
+}
 body.dark-mode .sidebar,
 body.dark-mode .card,
 body.dark-mode .stat-card,
