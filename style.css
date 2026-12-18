@@ -340,3 +340,47 @@ body.dark-mode p {
 .pending-card {
   border-left: 5px solid #f59e0b;
 }
+/* Professional Quick Actions */
+.quick-actions {
+  padding: 28px;
+  border-radius: 18px;
+}
+
+.quick-actions h2 {
+  margin-bottom: 8px;
+  color: #526df5;
+}
+
+.quick-actions > p {
+  color: #888;
+  margin-bottom: 22px;
+  font-size: 14px;
+}
+
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.action-buttons button {
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.action-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(82, 109, 245, 0.2);
+}
+
+@media (max-width: 500px) {
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
+}
