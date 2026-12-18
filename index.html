@@ -67,12 +67,26 @@ index.html
   </div>
       </div>
 
-      <div class="card">
-        <h2>Quick Actions</h2>
-        <button onclick="showPage('tasks')">+ Add Task</button>
-        <button onclick="showPage('notes')">+ Create Note</button>
-        <button onclick="showPage('chat')">Ask AI</button>
-      </div>
+      
+<div class="card quick-actions">
+  <h2>Quick Actions</h2>
+  <p>What would you like to do today?</p>
+
+  <div class="action-buttons">
+    <button onclick="showPage('tasks')">
+      ➕ Add Task
+    </button>
+
+    <button onclick="showPage('notes')">
+      📝 Create Note
+    </button>
+
+    <button onclick="showPage('chat')">
+      🤖 Ask AI
+    </button>
+  </div>
+</div>
+      
     </section>
 
     <section id="chat" class="page hidden">
