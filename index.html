@@ -11,18 +11,22 @@ index.html
 <body>
 
 <div class="app">
-  <aside class="sidebar">
-    <h2>⚡ SmartFlow AI</h2>
-    <p class="tagline">Your productivity partner</p>
-<button id="themeToggle" 
-  onclick="toggleTheme()">🌙 Dark Mode</button>
+  
+<aside class="sidebar">
+  <h2>⚡ SmartFlow AI</h2>
+  <p class="tagline">Your productivity partner</p>
+
+  <div class="sidebar-menu">
+    <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+
     <button onclick="showPage('dashboard')">🏠 Dashboard</button>
     <button onclick="showPage('chat')">🤖 AI Assistant</button>
     <button onclick="showPage('tasks')">✅ My Tasks</button>
     <button onclick="showPage('planner')">📅 Daily Planner</button>
     <button onclick="showPage('notes')">📝 Notes</button>
     <button onclick="showPage('focus')">⏱ Focus Timer</button>
-  </aside>
+  </div>
+</aside>
 
   <main class="main">
     <header>
