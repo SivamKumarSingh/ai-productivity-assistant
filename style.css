@@ -457,3 +457,18 @@ body.dark-mode .welcome-card h2,
 body.dark-mode .welcome-card p {
   color: #ffffff;
 }
+/* Dark Mode Header Fix */
+
+body.dark-mode .profile {
+  background: #1f2937;
+  color: #ffffff !important;
+  border: 1px solid #374151;
+}
+
+body.dark-mode header h1 {
+  color: #ffffff !important;
+}
+
+body.dark-mode header p {
+  color: #d1d5db !important;
+}
