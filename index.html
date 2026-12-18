@@ -1,1 +1,115 @@
 index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Productivity Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <h2>⚡ SmartFlow AI</h2>
+    <p class="tagline">Your productivity partner</p>
+
+    <button onclick="showPage('dashboard')">🏠 Dashboard</button>
+    <button onclick="showPage('chat')">🤖 AI Assistant</button>
+    <button onclick="showPage('tasks')">✅ My Tasks</button>
+    <button onclick="showPage('planner')">📅 Daily Planner</button>
+    <button onclick="showPage('notes')">📝 Notes</button>
+    <button onclick="showPage('focus')">⏱ Focus Timer</button>
+  </aside>
+
+  <main class="main">
+    <header>
+      <div>
+        <h1>AI Productivity Assistant</h1>
+        <p>Organize your day. Achieve more.</p>
+      </div>
+      <div class="profile">👤 My Workspace</div>
+    </header>
+
+    <section id="dashboard" class="page">
+      <h2>Welcome Back! 👋</h2>
+      <p>Your productivity starts here.</p>
+
+      <div class="stats">
+        <div class="card">
+          <h3>Total Tasks</h3>
+          <h2 id="totalTasks">0</h2>
+        </div>
+        <div class="card">
+          <h3>Completed</h3>
+          <h2 id="completedTasks">0</h2>
+        </div>
+        <div class="card">
+          <h3>Pending</h3>
+          <h2 id="pendingTasks">0</h2>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Quick Actions</h2>
+        <button onclick="showPage('tasks')">+ Add Task</button>
+        <button onclick="showPage('notes')">+ Create Note</button>
+        <button onclick="showPage('chat')">Ask AI</button>
+      </div>
+    </section>
+
+    <section id="chat" class="page hidden">
+      <h2>🤖 AI Assistant</h2>
+      <div id="chatMessages" class="chat-box">
+        <div class="message bot">Hello! How can I help you today?</div>
+      </div>
+      <div class="chat-input">
+        <input id="chatInput" placeholder="Ask me anything...">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+      <p class="hint">Demo assistant. Connect an AI API for real AI responses.</p>
+    </section>
+
+    <section id="tasks" class="page hidden">
+      <h2>✅ My Tasks</h2>
+      <div class="entry">
+        <input id="taskInput" placeholder="Enter a new task">
+        <button onclick="addTask()">Add Task</button>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+
+    <section id="planner" class="page hidden">
+      <h2>📅 Daily Planner</h2>
+      <input id="planDate" type="date">
+      <div class="entry">
+        <input id="planInput" placeholder="What is your plan?">
+        <button onclick="addPlan()">Add Plan</button>
+      </div>
+      <ul id="planList"></ul>
+    </section>
+
+    <section id="notes" class="page hidden">
+      <h2>📝 Notes Manager</h2>
+      <input id="noteTitle" placeholder="Note title">
+      <textarea id="noteContent" placeholder="Write your notes..."></textarea>
+      <button onclick="addNote()">Save Note</button>
+      <div id="notesList"></div>
+    </section>
+
+    <section id="focus" class="page hidden">
+      <h2>⏱ Focus Timer</h2>
+      <div class="timer" id="timer">25:00</div>
+      <button onclick="startTimer()">Start</button>
+      <button onclick="pauseTimer()">Pause</button>
+      <button onclick="resetTimer()">Reset</button>
+      <p>Stay focused. One task at a time.</p>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
